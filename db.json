@@ -1,0 +1,23 @@
+{
+  "genres": [
+    {
+      "name": "Komedi",
+      "id": "nzDRH3EB_VU"
+    },
+    {
+      "name": "Romantis",
+      "id": "u1nYWK0s28s"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Raditya Dika",
+      "id": "wYEtz4xB4as"
+    },
+    {
+      "name": "Herdyawan",
+      "id": "gE1zNmCbS0Y"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
